@@ -3,7 +3,7 @@
 **Data engineer (T-SQL, SSIS/ETL, Power BI) who builds apps and local AI tools with AI-assisted development.**
 
 My background is data: T-SQL and query tuning, SSIS pipelines, and reporting in Power BI and Grafana.
-Outside it I ship small, focused apps and local-LLM tools, written with AI coding assistants and run on my own hardware.
+Alongside that, I ship small, focused apps and local-LLM tools, written with AI coding assistants and run on my own hardware.
 
 ## What I'm working on
 
